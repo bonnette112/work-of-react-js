@@ -1,0 +1,2 @@
+- [ ] Update Navbar.jsx: Import useState, add state for menu toggle, add hamburger button, wrap nav links in conditional div
+- [ ] Update Navbar.css: Style hamburger icon, hide nav-menu by default, show when open
